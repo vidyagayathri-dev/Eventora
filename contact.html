@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Contact EVENTORA for professional event planning and management services.">
+
+    <title>Contact EVENTORA | Event Planning</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <a class="brand" href="index.html">
+            EVENT<span>ORA</span><i>.</i>
+        </a>
+
+        <button class="menu-toggle"
+            aria-label="Open navigation"
+            aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="main-nav">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="packages.html">Packages</a>
+            <a href="inspiration.html">Ideas</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="process.html">Process</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="faq.html">FAQ</a>
+
+            <a class="nav-cta" href="contact.html">
+                Plan an event <b>↗</b>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- PAGE HERO -->
+
+        <section class="page-hero">
+
+            <div class="section-kicker">
+                LET'S BEGIN SOMETHING SPECIAL
+            </div>
+
+            <h1>
+                Tell us what<br>
+                <em>you're dreaming of.</em>
+            </h1>
+
+            <p>
+                Share your ideas with us. Let's work together
+                to create an unforgettable celebration.
+            </p>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section class="section contact-layout">
+
+            <!-- CONTACT INFORMATION -->
+
+            <div class="contact-aside">
+
+                <div class="section-kicker">
+                    START A CONVERSATION
+                </div>
+
+                <h2>
+                    Every great event<br>
+                    begins with <em>a hello.</em>
+                </h2>
+
+                <p>
+                    Whether you are planning a wedding,
+                    corporate gathering or private celebration,
+                    we would love to hear about your ideas.
+                </p>
+
+                <div class="contact-detail">
+
+                    <small>EMAIL</small>
+
+                    <a href="mailto:hello@eventora.example">
+                        hello@eventora.example
+                    </a>
+
+                </div>
+
+                <div class="contact-detail">
+
+                    <small>LOCATION</small>
+
+                    <span>
+                        Chennai, India · Events across India
+                    </span>
+
+                </div>
+
+                <div class="contact-detail">
+
+                    <small>WORKING HOURS</small>
+
+                    <span>
+                        Monday – Saturday
+                    </span>
+
+                </div>
+
+                <p class="disclaimer">
+                    EVENTORA is an internship demonstration project.
+                    Contact details are sample information.
+                </p>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+
+            <form class="form-card contact-form" id="contactForm">
+
+                <h2>Tell Us About Your Event</h2>
+
+                <p class="form-intro">
+                    Complete the details below to prepare your enquiry.
+                </p>
+
+
+                <!-- NAME AND EMAIL -->
+
+                <div class="form-row">
+
+                    <label>
+                        Full Name *
+
+                        <input
+                            type="text"
+                            name="name"
+                            id="fullName"
+                            placeholder="Enter your full name"
+                            required
+                            minlength="2">
+                    </label>
+
+
+                    <label>
+                        Email Address *
+
+                        <input
+                            type="email"
+                            name="email"
+                            id="email"
+                            placeholder="you@example.com"
+                            required>
+                    </label>
+
+                </div>
+
+
+                <!-- PHONE AND EVENT -->
+
+                <div class="form-row">
+
+                    <label>
+                        Phone Number *
+
+                        <input
+                            type="tel"
+                            name="phone"
+                            id="phone"
+                            placeholder="+91 9876543210"
+                            pattern="[0-9+() -]{10,16}"
+                            required>
+                    </label>
+
+
+                    <label>
+                        Event Type *
+
+                        <select name="event" id="eventType" required>
+
+                            <option value="">Select event</option>
+
+                            <option value="Wedding">Wedding</option>
+
+                            <option value="Engagement">Engagement</option>
+
+                            <option value="Corporate event">
+                                Corporate Event
+                            </option>
+
+                            <option value="Birthday">Birthday</option>
+
+                            <option value="Private celebration">
+                                Private Celebration
+                            </option>
+
+                            <option value="Other">Other</option>
+
+                        </select>
+
+                    </label>
+
+                </div>
+
+
+                <!-- DATE AND GUESTS -->
+
+                <div class="form-row">
+
+                    <label>
+                        Preferred Event Date
+
+                        <input
+                            type="date"
+                            name="date"
+                            id="eventDate">
+                    </label>
+
+
+                    <label>
+                        Estimated Guests
+
+                        <select name="guests" id="guests">
+
+                            <option value="">Choose range</option>
+
+                            <option>Below 50</option>
+
+                            <option>50–100</option>
+
+                            <option>100–250</option>
+
+                            <option>250–500</option>
+
+                            <option>500+</option>
+
+                        </select>
+
+                    </label>
+
+                </div>
+
+
+                <!-- PACKAGE AND BUDGET -->
+
+                <div class="form-row">
+
+                    <label>
+                        Preferred Package
+
+                        <select name="package" id="packageType">
+
+                            <option value="">Select package</option>
+
+                            <option value="Essential">Essential</option>
+
+                            <option value="Signature">Signature</option>
+
+                            <option value="Bespoke">Bespoke</option>
+
+                            <option value="Custom Package">
+                                Custom Package
+                            </option>
+
+                        </select>
+
+                    </label>
+
+
+                    <label>
+                        Estimated Budget
+
+                        <select name="budget" id="budget">
+
+                            <option value="">Select budget</option>
+
+                            <option>Below ₹25,000</option>
+
+                            <option>₹25,000 – ₹50,000</option>
+
+                            <option>₹50,000 – ₹1,00,000</option>
+
+                            <option>₹1,00,000 – ₹3,00,000</option>
+
+                            <option>Above ₹3,00,000</option>
+
+                        </select>
+
+                    </label>
+
+                </div>
+
+
+                <!-- MESSAGE -->
+
+                <label>
+                    Additional Requirements *
+
+                    <textarea
+                        name="message"
+                        id="message"
+                        rows="5"
+                        placeholder="Tell us about your event, preferred location, theme and requirements..."
+                        required
+                        minlength="10"></textarea>
+                </label>
+
+
+                <!-- SUBMIT -->
+
+                <button class="button button-dark" type="submit">
+                    Submit Enquiry ↗
+                </button>
+
+
+                <p
+                    class="form-message"
+                    id="formMessage"
+                    aria-live="polite">
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+            <div>
+
+                <a class="brand brand-light" href="index.html">
+                    EVENT<span>ORA</span><i>.</i>
+                </a>
+
+                <p>
+                    Thoughtfully planned.
+                    Beautifully remembered.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="packages.html">Packages</a>
+                <a href="inspiration.html">Ideas</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="process.html">Process</a>
+                <a href="contact.html">Contact</a>
+                <a href="faq.html">FAQ</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <span>LET'S TALK</span>
+
+                <a href="contact.html">
+                    Start planning ↗
+                </a>
+
+                <small>
+                    Chennai · Available for celebrations across India
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © <span class="year"></span>
+                EVENTORA. All rights reserved.
+            </span>
+
+            <span>
+                Every moment deserves a beautiful plan.
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
